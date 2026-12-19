@@ -40,7 +40,7 @@
     "commander": "^4.1.1",
     "debug": "^4.1.1",
     "getos": "^3.1.4",
-    "glob": "^7.1.6",
+    "glob": "^15.0.9",
     "is-administrator": "^1.0.1",
     "properties": "^1.2.1",
     "request": "^2.88.2"
